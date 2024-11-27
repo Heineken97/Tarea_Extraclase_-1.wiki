@@ -1,3 +1,3 @@
 Este proyecto es una aplicación de escritorio desarrollada en JavaFX que permite cargar un archivo CSV con notas de estudiantes y mostrarlas en una tabla en pantalla.
 
-![image](https://github.com/user-attachments/assets/0bcc4f20-cf47-4d33-8a20-e80bc2639552)
+![image](https://github.com/user-attachments/assets/20f12b5c-c8dc-48ea-8e14-8efe8c93437c)
